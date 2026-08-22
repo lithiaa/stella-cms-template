@@ -2,6 +2,10 @@
 
 Template frontend CMS editorial mandiri untuk tim backend. Dibangun dengan Vite, React, TypeScript, React Router, Lucide, dan CSS native. Seluruh interaksi memakai state lokal; tidak ada backend atau dependensi editor berat.
 
+## Pratinjau
+
+![Preview Stella CMS Dashboard](docs/screenshots/overview.png)
+
 ## Menjalankan proyek
 
 ```bash
